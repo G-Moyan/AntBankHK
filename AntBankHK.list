@@ -1,0 +1,28 @@
+# NAME: AntBankHK
+# DESCRIPTION: 蚂蚁银行(香港) Ant Bank (HK) 完整分流规则（含 mPaaS 国际网关、ZOLOZ 人脸核身及 AlipayHK 联动）
+# UPDATED: 2026-12-02
+
+# > 1. 蚂蚁银行(香港) 核心主域与子域 (含 www / business / raccoon 及各类 api、h5 子域)
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,antbank.com.hk
+DOMAIN-KEYWORD,antbank
+
+# > 2. Marmot Cloud 蚂蚁国际静态与客户端资源分发 (含 antbank-cdn / cdn.marmot-cloud.com)
+DOMAIN-SUFFIX,marmot-cloud.com
+
+# > 3. mPaaS 国际版移动网关 (iOS 客户端 RPC 通信与安全令牌交换，精确匹配不误伤大陆支付宝)
+DOMAIN,iaf.alipay.com
+DOMAIN,igs.alipay.com
+
+# > 4. ZOLOZ 实名认证与活体人脸识别 (开户 HKID OCR、换机绑定、大额转账刷脸)
+DOMAIN-SUFFIX,zoloz.com
+
+# > 5. AlipayHK 与蚂蚁国际跨境联动 (小程序入口、授权登录、eM+ 存款宝 / PayLater 联动)
+DOMAIN-SUFFIX,alipay.hk
+DOMAIN-SUFFIX,alipayhk.com
+DOMAIN-SUFFIX,alipay.com.hk
+DOMAIN-SUFFIX,alipayplus.com
+
+# > 6. 阿里云香港区域 OSS 与云服务接口 (电子结单、静态资源与香港节点上报)
+DOMAIN-SUFFIX,cn-hongkong.aliyuncs.com
+DOMAIN-SUFFIX,oss-cn-hongkong.aliyuncs.com
